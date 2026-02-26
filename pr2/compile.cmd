@@ -1,1 +1,1 @@
-javac -d classes -sourcepath sources sources/ua/edu/sumdu/j2se/pr2/*.java
+javac -d classes -sourcepath sources sources/*.java
