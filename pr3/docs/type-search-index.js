@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"pr3","l":"ConfigProcessor"},{"p":"pr3","l":"MainClass"},{"p":"pr3","l":"RectangleChecker"}];updateSearchResults();

@@ -1,0 +1,1 @@
+tagSearchIndex = [{"l":"Частина 1","h":"class pr3.MainClass","k":"16","u":"pr3/MainClass.html#-1-heading"},{"l":"Частина 2","h":"class pr3.MainClass","k":"16","u":"pr3/MainClass.html#-2-heading"}];updateSearchResults();

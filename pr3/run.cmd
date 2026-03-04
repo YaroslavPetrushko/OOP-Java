@@ -1,0 +1,1 @@
+java -classpath classes pr3.MainClass
