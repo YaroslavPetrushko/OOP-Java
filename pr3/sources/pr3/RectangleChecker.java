@@ -90,8 +90,11 @@ public class RectangleChecker {
         int diagABsq = (bx - ax) * (bx - ax) + (by - ay) * (by - ay);
         int diagCDsq = (dx - cx) * (dx - cx) + (dy - cy) * (dy - cy);
 
+        // ПЕРЕВІРКА НА ВІДРІЗОК: Точка А не може збігатися з жодною іншою точкою (C або D)
+        boolean pointsAreDistinct = (ax != cx || ay != cy) && (ax != dx || ay != dy);
+
         // Умова 3: діагоналі ненульові (щоб відкинути вироджені фігури)
-        return diagABsq == diagCDsq && diagABsq > 0;
+        return diagABsq == diagCDsq && diagABsq > 0 &&pointsAreDistinct;
     }
 
     /**
